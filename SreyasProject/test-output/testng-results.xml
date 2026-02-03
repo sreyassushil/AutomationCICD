@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-21T00:55:36 IST" name="Suite" finished-at="2026-01-21T00:56:17 IST" duration-ms="41111">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidations.errorValidation()[pri:0, instance:ECommerce.SreyasProject.ErrorValidations@638ef7ed]" name="errorValidation" class="ECommerce.SreyasProject.ErrorValidations"/>
+      </group> <!-- ErrorHandling -->
+      <group name="PurchaseOrder">
+        <method signature="StandAloneSeleniumClass2.submitOrder(java.util.HashMap)[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" name="submitOrder" class="ECommerce.SreyasProject.StandAloneSeleniumClass2"/>
+      </group> <!-- PurchaseOrder -->
+    </groups>
+    <test started-at="2026-01-21T00:55:36 IST" name="TestErrors" finished-at="2026-01-21T00:55:50 IST" duration-ms="14203">
+      <class name="ECommerce.SreyasProject.ErrorValidations">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:ECommerce.SreyasProject.ErrorValidations@638ef7ed]" started-at="2026-01-21T00:55:36 IST" name="launchApp" finished-at="2026-01-21T00:55:42 IST" duration-ms="5462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="errorValidation()[pri:0, instance:ECommerce.SreyasProject.ErrorValidations@638ef7ed]" started-at="2026-01-21T00:55:42 IST" name="errorValidation" finished-at="2026-01-21T00:55:49 IST" duration-ms="7650" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Incorrect email or password.] but found [Incorrect email password.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect email password.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at ECommerce.SreyasProject.ErrorValidations.errorValidation(ErrorValidations.java:16)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:833)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- errorValidation -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:ECommerce.SreyasProject.ErrorValidations@638ef7ed]" started-at="2026-01-21T00:55:50 IST" name="closeApp" finished-at="2026-01-21T00:55:50 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- ECommerce.SreyasProject.ErrorValidations -->
+    </test> <!-- TestErrors -->
+    <test started-at="2026-01-21T00:55:36 IST" name="TestSubmit" finished-at="2026-01-21T00:56:17 IST" duration-ms="41111">
+      <class name="ECommerce.SreyasProject.StandAloneSeleniumClass2">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:55:37 IST" name="launchApp" finished-at="2026-01-21T00:55:40 IST" duration-ms="3270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:55:40 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-21T00:56:00 IST" duration-ms="20400" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Hitech@1713, email=sreyas.sushil@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:00 IST" name="closeApp" finished-at="2026-01-21T00:56:00 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:00 IST" name="launchApp" finished-at="2026-01-21T00:56:03 IST" duration-ms="2892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:03 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-21T00:56:10 IST" duration-ms="7101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Apcu@1713, email=aparnachandran886@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:10 IST" name="closeApp" finished-at="2026-01-21T00:56:11 IST" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:11 IST" name="launchApp" finished-at="2026-01-21T00:56:16 IST" duration-ms="4852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="orderVerification()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:16 IST" name="orderVerification" finished-at="2026-01-21T00:56:17 IST" depends-on-methods="ECommerce.SreyasProject.StandAloneSeleniumClass2.submitOrder" duration-ms="1590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderVerification -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:ECommerce.SreyasProject.StandAloneSeleniumClass2@3e0e1046]" started-at="2026-01-21T00:56:17 IST" name="closeApp" finished-at="2026-01-21T00:56:17 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- ECommerce.SreyasProject.StandAloneSeleniumClass2 -->
+    </test> <!-- TestSubmit -->
+  </suite> <!-- Suite -->
+</testng-results>
